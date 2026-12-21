@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>להתלבש בסטייל בקלות</title>
+<meta name="claude:search" content="דף נחיתה להרשמה להדרכת סטיילינג חינמית בזום, בעברית. הדף נפתח בתמונה של הסטייליסטית ומציג את ההבטחה, הכאבים, מה מחכה בהדרכה, דוגמאות לפני ואחרי, סיפור אישי של הסטייליסטית, צילומי מסך של המלצות לקוחות מוואטסאפ וטופס הרשמה עם ספירה לאחור. עיצוב יוקרתי בגווני שמנת, זהב ופחם, בסגנון דף מכירה של קורס.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Assistant:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f0e7,#1c1916);
+--card:light-dark(#fffdf9,#26221e);
+--ink:light-dark(#2b2724,#f1e9de);
+--soft:light-dark(#6b625a,#bdb2a5);
+--gold:light-dark(#a8834c,#d2ad73);
+--line:light-dark(#e4d9ca,#3a342e);
+--coal:#2b2724;--cream:#f6f0e7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Assistant,Heebo,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Heebo,Arial,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,4.2vw,44px);font-weight:300;margin-bottom:28px}
+h3{font-size:20px;font-weight:500}
+p{margin:0 0 14px}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.narrow{max-width:760px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:999px;background:var(--gold);color:#fff;font:600 18px Heebo,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:12px;font:500 18px Heebo,Arial,sans-serif;color:var(--ink);text-decoration:none}
+.brand img{width:46px;height:44px;border-radius:10px;object-fit:cover}
+nav .btn{min-height:44px;padding:0 20px;font-size:16px}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.for{font-size:19px;color:var(--soft);margin-bottom:18px}
+.for b{color:var(--ink);font-weight:600}
+.by{font-size:17px;margin-bottom:10px}
+h1{font-size:clamp(44px,6.4vw,76px);font-weight:300;letter-spacing:-.01em;margin-bottom:22px}
+.promise{font-size:19px;margin-bottom:22px}
+.without{list-style:none;padding:0;margin:0 0 30px;border-inline-start:2px solid var(--gold);padding-inline-start:18px}
+.without li{margin:4px 0}
+.event{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;margin-bottom:24px;font-size:16px}
+.event strong{font:500 22px Heebo,Arial,sans-serif;display:block}
+.event span{color:var(--soft)}
+.gift{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.seats{font-size:15px;color:var(--soft)}
+.photo{position:relative}
+.photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:220px 220px 20px 20px;box-shadow:0 30px 60px -30px rgba(43,39,36,.45)}
+.photo .tag{position:absolute;bottom:22px;inset-inline-start:-14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:15px;box-shadow:0 10px 30px -14px rgba(0,0,0,.35)}
+.photo .tag b{display:block;font:500 17px Heebo,Arial,sans-serif}
+
+/* countdown */
+.count{display:flex;gap:10px;direction:rtl}
+.count div{background:var(--coal);color:var(--cream);border-radius:12px;padding:8px 0;width:64px;text-align:center;font-size:13px}
+.count b{display:block;font:500 26px/1.1 Heebo,Arial,sans-serif}
+
+/* pain */
+.pain{background:var(--card)}
+.pains{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.pains li{padding:20px 0;border-bottom:1px solid var(--line);font-size:clamp(19px,2.2vw,22px);display:flex;gap:16px;align-items:baseline}
+.pains li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--gold);transform:translateY(-3px)}
+
+/* turn */
+.turn{background:var(--coal);color:var(--cream)}
+.turn p{font-size:18px;color:#d9cfc2}
+.turn .big{font:300 clamp(28px,4vw,42px)/1.2 Heebo,Arial,sans-serif;color:var(--cream);margin:30px 0}
+.turn .big em{font-style:normal;color:#d2ad73}
+.turn .quote{font-size:21px;color:var(--cream)}
+
+/* learn */
+.learn .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-bottom:36px}
+.learn article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.learn article .n{font:300 44px/1 Heebo,Arial,sans-serif;color:var(--gold);margin-bottom:14px}
+.learn article p{color:var(--soft);margin:10px 0 0;font-size:16px}
+
+/* gallery */
+.gallery{background:var(--card)}
+.slides{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.slides figure{flex:0 0 min(100%,920px);scroll-snap-align:center;margin:0}
+.slides img{border-radius:18px;width:100%}
+.slides figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+.arrows{display:flex;gap:10px;margin-top:16px;align-items:center}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about aside{position:sticky;top:100px;text-align:center}
+.about aside img{width:100%;border-radius:24px;border:1px solid var(--line)}
+.about aside p{margin-top:16px;font:500 19px Heebo,Arial,sans-serif}
+.about aside span{display:block;font:400 15px Assistant,sans-serif;color:var(--soft)}
+.story p{font-size:18px}
+.story .three{font:300 clamp(24px,3vw,30px)/1.4 Heebo,Arial,sans-serif;margin:22px 0;border-inline-start:2px solid var(--gold);padding-inline-start:20px}
+.story .key{font:500 22px/1.4 Heebo,Arial,sans-serif;color:var(--gold);margin:26px 0}
+
+/* reviews */
+.reviews{background:var(--card)}
+.chats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:start;max-width:860px}
+.chats figure{margin:0;background:#0a0a0a;border-radius:26px;padding:10px;box-shadow:0 24px 50px -28px rgba(0,0,0,.55)}
+.chats img{width:100%;border-radius:18px}
+.reviews .sub{font-size:clamp(22px,2.6vw,28px);font-weight:300;margin:56px 0 22px}
+.wall{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.wall img{border-radius:16px;box-shadow:0 12px 28px -18px rgba(0,0,0,.45);height:auto}
+
+
+/* form */
+.join{background:var(--coal);color:var(--cream)}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(28px,5vw,64px);align-items:center}
+.join h2{color:var(--cream)}
+.join .event span{color:#bdb2a5}
+.join .count div{background:#3b3531}
+form{background:var(--cream);color:var(--coal);border-radius:24px;padding:30px;display:grid;gap:14px}
+form h3{font-size:22px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+input[type=text],input[type=tel],input[type=email]{font:16px Assistant,sans-serif;min-height:48px;border:1px solid #d6c9b8;border-radius:12px;padding:0 14px;background:#fff;color:#2b2724}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:#a8834c}
+#msg{font-size:15px;color:#6b4f2a;min-height:1em}
+footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+
+@media (max-width:860px){
+ .hero .wrap,.about .wrap,.join .wrap{grid-template-columns:minmax(0,1fr)}
+ .photo{max-width:420px;margin-inline:auto;order:-1}
+ .about aside{position:static;max-width:260px;margin-inline:auto}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <a class="brand" href="#top"><img src="logo.jpg" alt="לוגו MIKA">מיקה קיסוס · סטיילינג</a>
+ <a class="btn" href="#join">שרייני לי מקום</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+ <div>
+  <p class="for">במיוחד לנשים שאוהבות סטייל, אבל <b>מסתכלות במראה כל בוקר ופשוט לא מרוצות מאיך שהן נראות.</b></p>
+  <p class="by">הסטייליסטית מיקה קיסוס חושפת את השיטה שתהפוך את הארון שכבר יש לך ללוקים שבאמת מחמיאים לך:</p>
+  <h1>להתלבש בסטייל בקלות</h1>
+  <p class="promise">גלי איך להרכיב מהבגדים שכבר יש לך בארון לוקים אלגנטיים, מחמיאים ומלאי סטייל בתוך 5 דקות בלבד, בעזרת כללים פשוטים שאף פעם לא לימדו אותנו. כך תסתכלי במראה ותאהבי את מה שאת רואה, תצאי מהבית בביטחון ותקבלי מחמאות.</p>
+  <ul class="without">
+   <li>בלי לעמוד מול המראה ולהתבאס מהלוק,</li>
+   <li>בלי לקנות עוד בגדים שנשארים עם הטיקט,</li>
+   <li>ובלי להסתבך בשילובים או להיראות מתאמצת.</li>
+  </ul>
+  <div class="event">
+   <div><strong>יום שלישי, 22.12 · 20:00</strong><span>הדרכה חיה בזום, ללא עלות</span></div>
+   <div class="gift">🎁 שווי ההדרכה ₪150, חינם ל־400 הנרשמות הראשונות</div>
+  </div>
+  <div class="cta">
+   <a class="btn" href="#join">מיקה, שרייני לי מקום!</a>
+   <div class="count" data-count aria-label="ספירה לאחור עד ההדרכה"></div>
+  </div>
+ </div>
+ <div class="photo">
+  <img src="mika.jpg" alt="מיקה קיסוס, סטייליסטית, בחולצת תחרה לבנה עם חגורה חומה">
+  <div class="tag"><b>מיקה קיסוס</b>סטייליסטית</div>
+ </div>
+</div></header>
+
+<section class="band pain"><div class="narrow">
+ <h2>את מכירה את זה?</h2>
+ <ul class="pains">
+  <li>את מתלבשת, מסתכלת במראה, ומשהו פשוט לא זה. מחליפה חולצה, מנסה חצאית אחרת, ובסוף יוצאת מהבית עם תחושה ש"זו לא באמת את".</li>
+  <li>יום אחד את נראית מיליון דולר, ולמחרת עומדת מול אותו ארון ושום דבר לא יושב עלייך טוב.</li>
+  <li>הארון מלא בפריטים יפים, אבל כשאת לובשת אותם הם פשוט לא מחמיאים לך כמו שדמיינת בחנות.</li>
+  <li>את רואה נשים אחרות שנראות שיק בלי מאמץ, ורק אצלך כל לוק מרגיש קצת "לא זה".</li>
+  <li>ובימים שלא הספקת להתארגן, את מקווה לא לפגוש אף אחת מוכרת.</li>
+ </ul>
+</div></section>
+
+<section class="band turn"><div class="narrow">
+ <p>אם זיהית את עצמך באחד המשפטים, דעי שזה ממש לא חייב להיות ככה, והפתרון פשוט יותר ממה שאת חושבת.</p>
+ <p>רוב הנשים בטוחות שכדי לאהוב את איך שהן נראות צריך עוד בגדים, ליווי אישי בקניות, הרבה כסף או כמה קילו פחות. אז הן קונות עוד ועוד, מסתירות את מה שהן פחות אוהבות, ועדיין עומדות מול המראה ולא מרוצות.</p>
+ <p class="big">הבעיה אף פעם לא הייתה בגוף שלך או בארון שלך. פשוט אף אחד לא לימד אותך <em>את כללי הסטייל שמתאימים בדיוק לך.</em></p>
+ <p>אלה כללים פשוטים, וברגע שמבינים אותם, הבגדים שכבר יש לך מתחברים ללוקים שמחמיאים לך ומרגישים בול את.</p>
+ <p>את לא צריכה סטייליסטית, עוד בגדים, יותר כסף או דיאטה. את צריכה רק את הכללים הנכונים.</p>
+ <p class="quote">ובהדרכה אגלה לך אותם, כדי שתסתכלי במראה ותגידי לעצמך "וואו, איזה יפה אני", ותתכונני לשמוע "מה עשית? רזית? איפה קנית?". ואני ממש לא מגזימה.</p>
+</div></section>
+
+<section class="band learn"><div class="wrap">
+ <h2>מה מחכה לך בהדרכה?</h2>
+ <div class="grid" id="learn"></div>
+ <a class="btn" href="#join">אני בפנים!</a>
+</div></section>
+
+<section class="band gallery"><div class="wrap">
+ <h2>לפני ואחרי</h2>
+ <div class="slides" id="slides" tabindex="0" aria-label="דוגמאות לפני ואחרי">
+  <figure><img src="ba1.jpg" alt="לפני: סוודר סגול וחצאית ג'ינס. אחרי: סוודר ורוד, חצאית עור בורדו ומגפונים" loading="lazy"><figcaption>מסוודר רחב וחצאית ג'ינס, ללוק ורוד ובורדו עם חגורה שמסמנת מותן</figcaption></figure>
+  <figure><img src="ba2.jpg" alt="לפני: בלייזר כחול וחצאית אפורה. אחרי: חולצה לבנה, חצאית שחורה בנקודות ועקבים בורדו" loading="lazy"><figcaption>מבלייזר כבד, לחולצה לבנה, חצאית בנקודות ונגיעות בורדו</figcaption></figure>
+  <figure><img src="ba3.jpg" alt="לפני: חולצת פסים וחצאית ג'ינס שחורה. אחרי: סריג בז' וחצאית A עם חגורה" loading="lazy"><figcaption>מחולצת פסים וסניקרס, לסריג בז' וחצאית A עם מוקסינים</figcaption></figure>
+ </div>
+ <div class="arrows"><button type="button" id="prev" aria-label="הקודם">→</button><button type="button" id="next" aria-label="הבא">←</button></div>
+ <p class="note">התמונות להמחשה.</p>
+</div></section>
+
+<section class="band about"><div class="wrap">
+ <aside><img src="logo.jpg" alt="לוגו MIKA"><p>מיקה קיסוס<span>סטייליסטית במקצועי ובנשמתי</span></p></aside>
+ <div class="story">
+  <h2>נעים מאוד, אני מיקה</h2>
+  <p>אני בת 28, סטייליסטית במקצועי ובנשמתי. היום אני מלמדת נשים איך להרכיב לוקים מחמיאים ומלאי סטייל מהבגדים שכבר יש להן בארון. אבל פעם הייתי בדיוק בצד השני.</p>
+  <p>תמיד אהבתי בגדים, ובכל פעם שפגשתי את בת הדודה שלי הייתי מסתכלת עליה בהערצה. היא תמיד נראתה מיליון דולר, ואני הייתי אומרת לעצמי: "יום אחד, כשיהיה לי מספיק כסף, גם אני אתלבש ככה".</p>
+  <p>בינתיים הייתי מבזבזת שעות בחנויות, קונה בגדים שבסוף נשארו עם הטיקט, ובכל בוקר עומדת מול ארון מפוצץ, מודדת עוד ועוד בגדים ובסוף לובשת שוב את אותו הדבר.</p>
+  <p>אבל הכי כאב לי שיכולתי להשקיע כל כך הרבה זמן וכסף, ועדיין להסתכל במראה ולא לאהוב את מה שאני רואה. כבר התחלתי לחשוב שאולי פשוט אין לי את זה, שיש נשים שנולדו עם סטייל ואני לא אחת מהן.</p>
+  <p>עד שיום אחד ביקשתי מבת הדודה שלי שתלמד אותי את הסוד שלה. היא הפנתה אותי לסטייליסטית, ובאותה פגישה גיליתי משהו ששינה לי הכול:</p>
+  <p class="three">לא היה חסר לי כסף.<br>לא היו חסרים לי בגדים.<br>היו חסרים לי כמה כללים פשוטים שאף אחת לא לימדה אותי.</p>
+  <p>החלטתי ללמוד סטיילינג לעומק, והיום המציאות שלי נראית אחרת לגמרי. אני מרכיבה לוקים בדקות ספורות, יודעת בדיוק מה מחמיא לי ואיך להפוך גם בגדים פשוטים ללוק שנראה מושקע.</p>
+  <p>בשבת האחרונה כולם שאלו אותי מאיפה הבגדים שלי, ואפילו אמרו לי שרזיתי, למרות שלא ירדתי במשקל. אבל יותר מכל המחמאות, אני אוהבת את הרגע שבו אני עומדת מול המראה, מחייכת לעצמי ויוצאת מהבית בביטחון.</p>
+  <p>כשהתחלתי ללמד נשים אחרות את הכללים האלה, ראיתי שגם הן מצליחות להסתכל על הארון שלהן בעיניים חדשות, ולאהוב את איך שהן נראות.</p>
+  <p class="key">סטייל הוא לא כישרון שנולדים איתו. הוא מיומנות שאפשר ללמוד.</p>
+  <p>וזה בדיוק מה שאני רוצה ללמד גם אותך בהדרכה "להתלבש בסטייל בקלות": איך להרכיב לוקים מחמיאים מהבגדים שכבר יש לך, לאהוב את מה שאת רואה במראה ולקבל מחמאות. בלי לבזבז שעות מול המראה, בלי להוציא עוד אלפי שקלים על בגדים, ובלי להתאמץ כדי להיראות מיליון דולר.</p>
+ </div>
+</div></section>
+
+<section class="band reviews"><div class="wrap">
+ <h2>מה אומרות נשים שעשו איתי סטיילינג אישי</h2>
+ <div class="chats">
+  <figure><img src="review1.jpg" alt="הודעת וואטסאפ מלקוחה: את קוסמת! עשיתי איתך סטיילינג אישי והתוצאה פשוט וואו. יצאתי משם עם סדר בראש וגם בארון. סוף סוף הבנתי מה באמת הולך עם הגוף שלי, אילו גזרות וצבעים מרימים לי. ממליצה עלייך לכל אחת בחום." loading="lazy"></figure>
+  <figure class="r2"><img src="review2.jpg" alt="הודעת וואטסאפ מלקוחה: אהבתי מאוד את הסטיילינג שעשית לי. היום אחרי שהסברת לי אני מודעת לעצמי ומה מתאים ואיזה צבעים, ובאמת התחלתי לקנות בגדים לפי מה שלמדנו. אני שומעת כל היום מחמאות על הלוקים שאני לובשת." loading="lazy"></figure>
+ </div>
+ <h3 class="sub">ומה אומרים על הלוקים שאני מרכיבה</h3>
+ <div class="wall" id="wall"></div>
+</div></section>
+
+<section class="band join" id="join"><div class="wrap">
+ <div>
+  <h2>שרייני לך מקום בהדרכה</h2>
+  <div class="event">
+   <div><strong>יום שלישי, 22.12 · 20:00</strong><span>בזום, ללא עלות · מוגבל ל־400 נשים</span></div>
+  </div>
+  <p>ההדרכה מתחילה בעוד:</p>
+  <div class="count" data-count></div>
+ </div>
+ <form id="form" novalidate>
+  <h3>להרשמה ללא עלות</h3>
+  <label for="f-name">שם מלא<input type="text" id="f-name" name="name" autocomplete="name" required></label>
+  <label for="f-phone">טלפון<input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" required></label>
+  <label for="f-email">מייל<input type="email" id="f-email" name="email" autocomplete="email" required></label>
+  <label class="check" for="f-ok"><input type="checkbox" id="f-ok" name="ok">אני מאשרת הצטרפות לרשימת התפוצה</label>
+  <button class="btn" type="submit">אני רוצה לאהוב את מה שאני רואה במראה!</button>
+  <p id="msg" role="status"></p>
+ </form>
+</div></section>
+
+<footer>מיקה קיסוס · סטיילינג · להתלבש בסטייל בקלות</footer>
+
+<script>
+{
+const learn=[
+ ["הטעות הקטנה","שגורמת לך לא לאהוב את מה שאת רואה במראה: מה רוב הנשים מפספסות כשהן מתלבשות, ואיך שינוי אחד קטן משנה את כל התמונה."],
+ ["הנוסחה ללוק מחמיא","תבנית פשוטה וקבועה שתעזור לך להרכיב שילובים שמחמיאים לך, בלי למדוד חצי ארון."],
+ ["הסוד להקפיץ כל לוק","איך להפוך גם את הבגדים הכי פשוטים שלך ללוק מלא סטייל, בלי לקנות שום דבר חדש."],
+ ["3 צעדים לארון שעובד בשבילך","איך ליצור ארון שימושי ומלא אפשרויות, כדי שבכל בוקר תתלבשי בקלות ותחייכי למראה."]];
+document.getElementById('learn').innerHTML=learn.map((x,i)=>`<article><div class="n">${i+1}</div><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join('');
+
+
+const chats=[[265,"תגובה על סטטוס: וואו נדיר"],[335,"תגובה על סטטוס: איפה קונים את הבגדים?"],[250,"תגובה: מטורףףף"],[215,"תגובה: אלופה את!!"],[225,"תגובה: אמאלהההה, וואאאאוו"],[260,"תגובה: בואנה את גאונהה"],[245,"תגובה: מאוד יפה!!!"]];
+document.getElementById('wall').innerHTML=chats.map((c,i)=>`<img src="chat${i+1}.png" width="${c[0]}" alt="${c[1]}" loading="lazy">`).join('');
+
+const start=new Date('2026-12-22T20:00:00+02:00').getTime();
+const boxes=document.querySelectorAll('[data-count]');
+const tick=()=>{
+ let s=Math.max(0,Math.floor((start-Date.now())/1000));
+ const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),c=s%60;
+ const html=[[d,'ימים'],[h,'שעות'],[m,'דקות'],[c,'שניות']].map(([v,l])=>`<div><b>${String(v).padStart(2,'0')}</b>${l}</div>`).join('');
+ boxes.forEach(b=>b.innerHTML=html);
+};
+tick();setInterval(tick,1000);
+
+const slides=document.getElementById('slides');
+const go=dir=>{const f=slides.querySelector('figure');slides.scrollBy({left:dir*(f.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('next').addEventListener('click',()=>go(-1));
+document.getElementById('prev').addEventListener('click',()=>go(1));
+slides.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}if(e.key==='ArrowRight'){go(1);e.preventDefault()}});
+
+const form=document.getElementById('form'),msg=document.getElementById('msg');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const miss=[...form.querySelectorAll('[required]')].find(i=>!i.value.trim()||!i.checkValidity());
+ if(miss){msg.textContent='כדי להירשם צריך למלא שם, טלפון ומייל תקין.';miss.focus();return}
+ const btn=form.querySelector('button');btn.disabled=true;msg.textContent='שולחת…';
+ const data=new URLSearchParams({name:form.elements.name.value.trim(),phone:form.elements.phone.value.trim(),email:form.elements.email.value.trim(),ok:form.elements.ok.checked?'1':'0'});
+ fetch('https://script.google.com/macros/s/AKfycbyFx1uV9D_oFrWdZjjI25yXlhKzOVxmZP56TkadzVqRWsKOicZeZtqP2kSC61ztbKLt/exec',{method:'POST',mode:'no-cors',body:data})
+  .then(()=>{msg.textContent='נרשמת! עכשיו מעבירה אותך לקבוצת הוואטסאפ של ההדרכה…';setTimeout(()=>{location.href='https://chat.whatsapp.com/BwxGHewjvswHXL7kz4MqbO'},1200)})
+  .catch(()=>{btn.disabled=false;msg.textContent='משהו השתבש, נסי שוב בעוד רגע.'});
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
