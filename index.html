@@ -42,7 +42,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav .btn{min-height:44px;padding:0 20px;font-size:16px}
 
 /* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .wrap{max-width:860px;text-align:center}.hero .without{display:inline-block;text-align:start}.hero .event,.hero .cta{justify-content:center}
 .for{font-size:19px;color:var(--soft);margin-bottom:18px}
 .for b{color:var(--ink);font-weight:600}
 .by{font-size:17px;margin-bottom:10px}
@@ -135,6 +135,17 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
  .photo{max-width:420px;margin-inline:auto;order:-1}
  .about aside{position:static;max-width:260px;margin-inline:auto}
 }
+@media (max-width:600px){
+ .hero.band{padding-block:14px 40px}
+ .for{font-size:16px;line-height:1.4;margin-bottom:8px}
+ .by{font-size:15px;line-height:1.4;margin-bottom:6px}
+ .hero h1{font-size:34px;line-height:1.1;margin-bottom:8px}
+ .promise{font-size:15.5px;line-height:1.45;margin-bottom:10px}
+ .without{font-size:15.5px;line-height:1.4;margin-bottom:22px}
+ .without li{margin:1px 0}
+ nav .btn{white-space:nowrap;padding:0 16px;font-size:15px}
+ .brand{font-size:16px}
+}
 .fitgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,64px)}.fit h2{font-size:clamp(26px,3.4vw,36px)}.pains.not li::before{background:var(--line)}
 </style>
 </head>
@@ -164,10 +175,6 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
    <a class="btn" href="#join">מיקה, שרייני לי מקום!</a>
    <div class="count" data-count aria-label="ספירה לאחור עד ההדרכה"></div>
   </div>
- </div>
- <div class="photo">
-  <img src="mika.jpg" alt="מיקה קיסוס, סטייליסטית, בחולצת תחרה לבנה עם חגורה חומה">
-  <div class="tag"><b>מיקה קיסוס</b>סטייליסטית</div>
  </div>
 </div></header>
 
