@@ -136,15 +136,13 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
  .about aside{position:static;max-width:260px;margin-inline:auto}
 }
 @media (max-width:600px){
- .hero.band{padding-block:14px 40px}
- .for{font-size:16px;line-height:1.4;margin-bottom:8px}
- .by{font-size:15px;line-height:1.4;margin-bottom:6px}
- .hero h1{font-size:34px;line-height:1.1;margin-bottom:8px}
- .promise{font-size:15.5px;line-height:1.45;margin-bottom:10px}
- .without{font-size:15.5px;line-height:1.4;margin-bottom:22px}
- .without li{margin:1px 0}
- nav .btn{white-space:nowrap;padding:0 16px;font-size:15px}
- .brand{font-size:16px}
+ .hero.band{padding-block:0 40px}
+ .first{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:24px}
+ .for{font-size:21px;line-height:1.45;margin-bottom:14px}
+ .by{font-size:19px;line-height:1.45;margin-bottom:12px}
+ .hero h1{font-size:46px;line-height:1.1;margin-bottom:16px}
+ .promise{font-size:19.5px;line-height:1.55;margin-bottom:0}
+ .without{font-size:19px;line-height:1.5;margin-bottom:26px}
 }
 .fitgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,64px)}.fit h2{font-size:clamp(26px,3.4vw,36px)}.pains.not li::before{background:var(--line)}
 </style>
@@ -153,10 +151,12 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
 
 <header class="band hero" id="top"><div class="wrap">
  <div>
+  <div class="first">
   <p class="for">במיוחד לנשים שאוהבות סטייל, אבל <b>מסתכלות במראה כל בוקר ופשוט לא מרוצות מאיך שהן נראות.</b></p>
   <p class="by">הסטייליסטית מיקה קיסוס חושפת את השיטה שתהפוך את הארון שכבר יש לך ללוקים שבאמת מחמיאים לך:</p>
   <h1>להתלבש בסטייל בקלות</h1>
   <p class="promise">גלי איך להרכיב מהבגדים שכבר יש לך בארון לוקים אלגנטיים, מחמיאים ומלאי סטייל בתוך 5 דקות בלבד, בעזרת כללים פשוטים שאף פעם לא לימדו אותנו. כך תסתכלי במראה ותאהבי את מה שאת רואה, תצאי מהבית בביטחון ותקבלי מחמאות.</p>
+  </div>
   <ul class="without">
    <li>בלי לעמוד מול המראה ולהתבאס מהלוק,</li>
    <li>בלי לקנות עוד בגדים שנשארים עם הטיקט,</li>
