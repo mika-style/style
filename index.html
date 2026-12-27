@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>להתלבש בסטייל בקלות</title>
-<meta name="claude:search" content="דף נחיתה להרשמה להדרכת סטיילינג חינמית בזום, בעברית. הדף נפתח בתמונה של הסטייליסטית ומציג את ההבטחה, הכאבים, מה מחכה בהדרכה, דוגמאות לפני ואחרי, סיפור אישי של הסטייליסטית, צילומי מסך של המלצות לקוחות מוואטסאפ וטופס הרשמה עם ספירה לאחור. עיצוב יוקרתי בגווני שמנת, זהב ופחם, בסגנון דף מכירה של קורס.">
+<meta name="claude:search" content="דף נחיתה להרשמה להדרכת סטיילינג חינמית בזום, בעברית. הדף נפתח בתמונה של הסטייליסטית ומציג את ההבטחה, הכאבים, מה מחכה בהדרכה, דוגמאות לפני ואחרי, סיפור אישי של הסטייליסטית, צילומי מסך של המלצות לקוחות מוואטסאפ וטופס הרשמה עם ספירה לאחור. עיצוב יוקרתי בגווני בורדו, שמנת וזהב, בסגנון דף מכירה של קורס.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Assistant:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Frank+Ruhl+Libre:wght@500;700&family=Assistant:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f0e7,#1c1916);
@@ -146,11 +146,61 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
 }
 .fitgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,64px)}.fit h2{font-size:clamp(26px,3.4vw,36px)}.pains.not li::before{background:var(--line)}
 .faq h3{margin:26px 0 6px}.faq p{font-size:18px;color:var(--soft)}
+
+/* סגנון בורדו */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#f6eee3;--card:#fefaf3;--ink:#2e2220;--soft:#6a5850;--gold:#b88a4a;--line:#e8dac6;--coal:#4a1420;--cream:#fdf6ea;--wine:#6b1f2d;--sand:#efe3cf;--serif:"Frank Ruhl Libre",David,serif}
+body{font-family:Heebo,Arial,sans-serif;padding-bottom:76px}
+h1,h2,.turn .big,.story .three,.reviews .sub,.learn article .n{font-family:var(--serif)}
+h1,h2{color:var(--wine);font-weight:700;letter-spacing:0}
+h2{font-size:clamp(32px,4.2vw,46px)}
+.btn{background:linear-gradient(135deg,#6b1f2d,#8c2a3c);color:#fff8ec;font-weight:700;min-height:58px;padding:0 36px;box-shadow:0 14px 28px -12px rgba(107,31,45,.6)}
+.hero{background:radial-gradient(60% 70% at 100% 0,#ecdfca 0,transparent 70%),radial-gradient(50% 60% at 0 100%,#ead9d0 0,transparent 70%),var(--bg)}
+.hero .wrap{max-width:1120px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,84px);align-items:center;text-align:start}
+.hero .event,.hero .cta{justify-content:flex-start}
+.for b,.event strong{color:var(--wine);font-weight:700}
+h1{font-size:clamp(48px,6.6vw,84px);line-height:1.04}
+.without{border-inline-start-width:3px;color:var(--soft)}
+.gift{border-radius:999px;border-color:#e3cfa6;font-weight:600;padding:11px 20px;box-shadow:0 12px 26px -18px rgba(74,20,32,.5)}
+.hero .photo{margin:0;text-align:center}
+.photo img,.about aside img{border:6px solid var(--card);box-shadow:0 26px 54px -26px rgba(74,20,32,.5)}
+.photo img{border-radius:999px 999px 26px 26px;aspect-ratio:3/4.2}
+.photo figcaption{margin-top:16px;color:var(--soft)}
+.photo figcaption b,.about aside p{color:var(--wine);font-weight:700}
+.photo figcaption b{display:block;font-size:19px}
+.count b{font-weight:700}
+.turn p{color:#ecdccb}.turn .big{font-weight:700}.turn .big em{color:#dcb983}
+.learn article{box-shadow:0 18px 36px -28px rgba(74,20,32,.45)}.learn article h3{color:var(--wine);font-weight:700}.learn article .n{font-weight:700}
+.learn .wrap>.btn{display:flex;width:fit-content;margin-inline:auto}
+.gallery,.faq{background:var(--bg)}
+.slides img{border:5px solid var(--card);border-radius:24px}
+.arrows button{background:var(--card);color:var(--wine)}
+.about{background:var(--sand)}
+.about aside img{border-radius:26px;aspect-ratio:3/4;object-fit:cover;object-position:center}
+.story .three{font-weight:700;color:var(--wine);border-inline-start-width:3px}.story .key{color:var(--wine);font-weight:700}
+.reviews .sub{font-weight:700;color:var(--wine)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:14px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 24px;font-weight:700;font-size:19px;color:var(--wine)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:28px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:18px}
+.faq details p{padding:0 24px 20px;margin:0}
+.join{background:radial-gradient(60% 60% at 50% 0,#6a2a2c 0,transparent 75%),var(--coal)}
+.join .event strong{color:#dcb983}.join .event span{color:#ecdccb}
+.join .count div{background:rgba(255,246,234,.12);border:1px solid rgba(255,246,234,.22)}
+form{color:var(--ink)}form h3{color:var(--wine);font-weight:700}.check input{accent-color:var(--wine)}#msg{color:var(--wine)}
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px max(3vw,16px) calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--card) 95%,transparent);border-top:1px solid var(--line);transition:transform .25s}
+.bar.off{transform:translateY(110%);visibility:hidden}
+.bar strong{display:block;color:var(--wine);font-size:17px;line-height:1.3}.bar span{font-size:14px;color:var(--soft)}
+.bar .btn{min-height:50px;padding:0 26px;flex:none}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .photo{order:2;width:min(100%,360px)}}
+@media (max-width:600px){.first{min-height:calc(100svh - 76px)}.hero h1{font-size:54px;line-height:1.04}.bar strong{font-size:16px}.bar span{font-size:13px}.bar .btn{padding:0 20px;font-size:17px}}
 </style>
 </head>
 <body>
 
-<header class="band hero" id="top"><div class="wrap">
+<header class="band hero" id="top"><div class="wrap"><div>
  <div>
   <div class="first">
   <p class="for">במיוחד לנשים שאוהבות סטייל, אבל <b>מבזבזות בכל בוקר זמן יקר בהתלבטות מה ללבוש ואיך לשלב.</b></p>
@@ -164,7 +214,7 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
    <li>ובלי להסתבך בשילובים או להיראות מתאמצת.</li>
   </ul>
   <div class="event">
-   <div><strong>מוצאי שבת, 16.1 · 20:30</strong><span>הדרכה חיה בזום, ללא עלות</span></div>
+   <div><strong>יום ראשון, 17.1 · 20:30</strong><span>הדרכה חיה בזום, ללא עלות</span></div>
    <div class="gift">🎁 100 מקומות בלבד, ללא עלות!</div>
   </div>
   <div class="cta">
@@ -172,6 +222,8 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
    <div class="count" data-count aria-label="ספירה לאחור עד ההדרכה"></div>
   </div>
  </div>
+ </div>
+ <figure class="photo"><img src="mika.jpg" alt="מיקה קיסוס, סטייליסטית"><figcaption><b>מיקה קיסוס</b>סטייליסטית במקצועי ובנשמתי</figcaption></figure>
 </div></header>
 
 <section class="band pain"><div class="narrow">
@@ -234,7 +286,7 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
 </div></section>
 
 <section class="band about"><div class="wrap">
- <aside><img src="logo.jpg" alt="לוגו MIKA"><p>מיקה קיסוס<span>סטייליסטית במקצועי ובנשמתי</span></p></aside>
+ <aside><img src="mika2.jpg" alt="מיקה קיסוס בשמלת בורדו" loading="lazy"><p>מיקה קיסוס<span>סטייליסטית במקצועי ובנשמתי</span></p></aside>
  <div class="story">
   <h2>נעים מאוד, אני מיקה</h2>
   <p>אני מיקה קיסוס, בת 28, סטייליסטית במקצועי ובנשמתי. היום אני מלמדת נשים איך להרכיב לוקים מחמיאים ומלאי סטייל.</p>
@@ -269,18 +321,12 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
 
 <section class="band faq"><div class="narrow">
  <h2>שאלות ותשובות</h2>
- <h3>מה ההבדל בין השיטה שלך לשיטות אחרות?</h3>
- <p>אין כאן חוקים נוקשים, ולא צריך לקנות מלתחה חדשה. את לומדת מה באמת מחמיא לך, מרכיבה לוקים מחמיאים מהבגדים שכבר יש לך תוך 5 דקות, וקונה רק את מה שעובד עלייך.</p>
- <h3>אני אמא עסוקה, זה מתאים לי?</h3>
- <p>כן. הכללים פשוטים וגמישים, ומתאימים לכל לו"ז, בלי לדרוש ממך להפוך למישהי אחרת.</p>
- <h3>מה ייצא לי מזה בתכל'ס?</h3>
- <p>תצאי מההדרכה עם בהירות מול המראה: תדעי מה מחמיא לך, איך לשלב את מה שכבר יש לך, ואיך להתלבש בבוקר בסטייל ובביטחון.</p>
- <h3>כמה זה עולה?</h3>
- <p>ההדרכה במתנה, ללא עלות.</p>
- <h3>האם תהיה הקלטה?</h3>
- <p>לא תהיה הקלטה, אז כדאי לשריין את הזמן ביומן ולהגיע ללייב. שם גם תוכלי לשאול אותי שאלות.</p>
- <h3>מה קורה אחרי ההרשמה?</h3>
- <p>מיד תעברי לקבוצת הוואטסאפ של ההדרכה, ושם יישלח קישור הזום.</p>
+ <details><summary>מה ההבדל בין השיטה שלך לשיטות אחרות?</summary><p>אין כאן חוקים נוקשים, ולא צריך לקנות מלתחה חדשה. את לומדת מה באמת מחמיא לך, מרכיבה לוקים מחמיאים מהבגדים שכבר יש לך תוך 5 דקות, וקונה רק את מה שעובד עלייך.</p></details>
+ <details><summary>אני אמא עסוקה, זה מתאים לי?</summary><p>כן. הכללים פשוטים וגמישים, ומתאימים לכל לו"ז, בלי לדרוש ממך להפוך למישהי אחרת.</p></details>
+ <details><summary>מה ייצא לי מזה בתכל'ס?</summary><p>תצאי מההדרכה עם בהירות מול המראה: תדעי מה מחמיא לך, איך לשלב את מה שכבר יש לך, ואיך להתלבש בבוקר בסטייל ובביטחון.</p></details>
+ <details><summary>כמה זה עולה?</summary><p>ההדרכה במתנה, ללא עלות.</p></details>
+ <details><summary>האם תהיה הקלטה?</summary><p>לא תהיה הקלטה, אז כדאי לשריין את הזמן ביומן ולהגיע ללייב. שם גם תוכלי לשאול אותי שאלות.</p></details>
+ <details><summary>מה קורה אחרי ההרשמה?</summary><p>מיד תעברי לקבוצת הוואטסאפ של ההדרכה, ושם יישלח קישור הזום.</p></details>
 </div></section>
 
 <section class="band join" id="join">
@@ -288,7 +334,7 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
  <div>
   <h2>שרייני לך מקום בהדרכה</h2>
   <div class="event">
-   <div><strong>מוצאי שבת, 16.1 · 20:30</strong><span>בזום, ללא עלות · ל־100 נשים בלבד</span></div>
+   <div><strong>יום ראשון, 17.1 · 20:30</strong><span>בזום, ללא עלות · ל־100 נשים בלבד</span></div>
   </div>
   <p>ההדרכה מתחילה בעוד:</p>
   <div class="count" data-count></div>
@@ -305,6 +351,7 @@ footer{padding:28px max(5vw,16px);text-align:center;color:var(--soft);font-size:
 </div></section>
 
 <footer>מיקה קיסוס · סטיילינג · להתלבש בסטייל בקלות</footer>
+<div class="bar" id="bar"><div><strong>יום ראשון, 17.1 · 20:30</strong><span>בזום, ללא עלות · 100 מקומות</span></div><a class="btn" href="#join">אני בפנים!</a></div>
 
 <script>
 {
@@ -320,7 +367,7 @@ document.getElementById('learn').innerHTML=learn.map((x,i)=>`<article><div class
 const chats=[[265,"תגובה על סטטוס: וואו נדיר"],[335,"תגובה על סטטוס: איפה קונים את הבגדים?"],[250,"תגובה: מטורףףף"],[215,"תגובה: אלופה את!!"],[225,"תגובה: אמאלהההה, וואאאאוו"],[260,"תגובה: בואנה את גאונהה"],[245,"תגובה: מאוד יפה!!!"]];
 document.getElementById('wall').innerHTML=chats.map((c,i)=>`<img src="chat${i+1}.png" width="${c[0]}" alt="${c[1]}" loading="lazy">`).join('');
 
-const start=new Date('2027-01-16T20:30:00+02:00').getTime();
+const start=new Date('2027-01-17T20:30:00+02:00').getTime();
 const boxes=document.querySelectorAll('[data-count]');
 const tick=()=>{
  let s=Math.max(0,Math.floor((start-Date.now())/1000));
@@ -329,6 +376,8 @@ const tick=()=>{
  boxes.forEach(b=>b.innerHTML=html);
 };
 tick();setInterval(tick,1000);
+
+new IntersectionObserver(e=>document.getElementById('bar').classList.toggle('off',e[0].isIntersecting)).observe(document.getElementById('join'));
 
 const slides=document.getElementById('slides');
 const go=dir=>{const f=slides.querySelector('figure');slides.scrollBy({left:dir*(f.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
