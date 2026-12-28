@@ -194,6 +194,8 @@ form{color:var(--ink)}form h3{color:var(--wine);font-weight:700}.check input{acc
 .bar .btn{min-height:50px;padding:0 26px;flex:none}
 @media (prefers-reduced-motion:reduce){.bar{transition:none}}
 @media (max-width:600px){.first{min-height:calc(100svh - 76px)}.hero h1{font-size:54px;line-height:1.04}.bar strong{font-size:16px}.bar span{font-size:13px}.bar .btn{padding:0 20px;font-size:17px}}
+
+.about .wrap{display:block;max-width:820px}
 </style>
 </head>
 <body>
@@ -271,19 +273,7 @@ form{color:var(--ink)}form h3{color:var(--wine);font-weight:700}.check input{acc
  </div>
 </div></section>
 
-<section class="band gallery"><div class="wrap">
- <h2>לפני ואחרי</h2>
- <div class="slides" id="slides" tabindex="0" aria-label="דוגמאות לפני ואחרי">
-  <figure><img src="ba1.jpg" alt="לפני: סוודר סגול וחצאית ג'ינס. אחרי: סוודר ורוד, חצאית עור בורדו ומגפונים" loading="lazy"><figcaption>מסוודר רחב וחצאית ג'ינס, ללוק ורוד ובורדו עם חגורה שמסמנת מותן</figcaption></figure>
-  <figure><img src="ba2.jpg" alt="לפני: בלייזר כחול וחצאית אפורה. אחרי: חולצה לבנה, חצאית שחורה בנקודות ועקבים בורדו" loading="lazy"><figcaption>מבלייזר כבד, לחולצה לבנה, חצאית בנקודות ונגיעות בורדו</figcaption></figure>
-  <figure><img src="ba3.jpg" alt="לפני: חולצת פסים וחצאית ג'ינס שחורה. אחרי: סריג בז' וחצאית A עם חגורה" loading="lazy"><figcaption>מחולצת פסים וסניקרס, לסריג בז' וחצאית A עם מוקסינים</figcaption></figure>
- </div>
- <div class="arrows"><button type="button" id="prev" aria-label="הקודם">→</button><button type="button" id="next" aria-label="הבא">←</button></div>
- <p class="note">התמונות להמחשה.</p>
-</div></section>
-
 <section class="band about"><div class="wrap">
- <aside><img src="mika2.jpg" alt="מיקה קיסוס בשמלת בורדו" loading="lazy"><p>מיקה קיסוס<span>סטייליסטית במקצועי ובנשמתי</span></p></aside>
  <div class="story">
   <h2>נעים מאוד, אני מיקה</h2>
   <p>אני מיקה קיסוס, בת 28, סטייליסטית במקצועי ובנשמתי. היום אני מלמדת נשים איך להרכיב לוקים מחמיאים ומלאי סטייל.</p>
@@ -376,11 +366,6 @@ tick();setInterval(tick,1000);
 
 new IntersectionObserver(e=>document.getElementById('bar').classList.toggle('off',e[0].isIntersecting)).observe(document.getElementById('join'));
 
-const slides=document.getElementById('slides');
-const go=dir=>{const f=slides.querySelector('figure');slides.scrollBy({left:dir*(f.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
-document.getElementById('next').addEventListener('click',()=>go(-1));
-document.getElementById('prev').addEventListener('click',()=>go(1));
-slides.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}if(e.key==='ArrowRight'){go(1);e.preventDefault()}});
 
 const form=document.getElementById('form'),msg=document.getElementById('msg');
 form.addEventListener('submit',e=>{
